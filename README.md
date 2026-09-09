@@ -1,7 +1,7 @@
 - 👋 Hi, I’m G1rdo
 - 👀 I’m interested in cybersecurity, rust, c++, python, Ai, Raspberry pi's, and automation
 - 🌱 I’m currently learning rust and memory forensics
-- 💞️ I’m looking to collaborate on my HydroBrain project
+- 💞️ I’m looking to collaborate in any project that catches my interest!
 - 📫 You can reach me in the comments of any of my projects
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I love to cook
