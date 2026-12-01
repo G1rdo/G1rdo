@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate in any project that catches my interest!
 - 📫 You can reach me in the comments of any of my projects
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: I love to cook
+- ⚡ Fun fact: I love to cook & garden
 
 <!---
 G1rdo/G1rdo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
